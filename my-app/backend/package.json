@@ -1,0 +1,27 @@
+{
+  "name": "my-app-backend",
+  "version": "1.0.0",
+  "description": "Backend server for my-app",
+  "main": "sever.js",
+  "scripts": {
+    "start": "node sever.js",
+    "dev": "nodemon sever.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.6",
+    "dotenv": "^16.6.1",
+    "express": "^4.22.1",
+    "jsonwebtoken": "^9.0.3",
+    "multer": "^2.1.1",
+    "mysql2": "^3.2.0",
+    "pg": "^8.20.0",
+    "stripe": "^22.0.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}

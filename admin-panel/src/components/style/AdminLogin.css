@@ -1,0 +1,234 @@
+@import url('https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500;600&display=swap');
+
+:root {
+  --bg:         #0a0f0c;
+  --surface:    #111a14;
+  --surface-2:  #182119;
+  --border:     #1f3325;
+  --green:      #52b788;
+  --green-dim:  #2d6a4f;
+  --green-pale: #0d2018;
+  --text:       #e8f5eb;
+  --text-mid:   #7a9e8a;
+  --text-dim:   #3d5a47;
+  --red:        #e76f51;
+  --red-pale:   #2d1510;
+  --radius:     14px;
+  --radius-sm:  8px;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+.al-page {
+  min-height: 100vh;
+  display: flex;
+  font-family: 'Inter', sans-serif;
+  background: black;
+}
+
+
+
+
+
+.al-form-side {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 24px;
+}
+
+.al-card {
+  width: 100%;
+  max-width: 400px;
+  background: #ffff;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 48px 40px;
+  box-shadow: 0 24px 80px rgba(0,0,0,0.5);
+}
+
+.al-card__head {
+  text-align: center;
+  margin-bottom: 36px;
+}
+
+.al-shield {
+  font-size: 40px;
+  margin-bottom: 16px;
+  display: block;
+}
+
+.al-title {
+  font-family: 'Inter', sans-serif;
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: black;
+  margin-bottom: 6px;
+}
+
+.al-subtitle {
+  font-size: 0.85rem;
+  color: black;
+  font-weight: 300;
+}
+
+/* ── Error ── */
+.al-error {
+  color: var(--red);
+  padding: 12px 16px;
+  font-weight: bold;
+  font-size: 0.88rem;
+  margin-bottom: 24px;
+  display: flex;
+  gap: 8px;
+  align-items: center;
+
+}
+
+/* ── Form ── */
+.al-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.al-field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.al-label {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: black;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.al-input-wrap {
+  position: relative;
+}
+
+.al-input {
+  width: 100%;
+  padding: 14px 16px;
+  background: black;
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius-sm);
+  color: rgb(58, 58, 58);
+  font-family: 'Inter', sans-serif;
+  font-size: 0.95rem;
+  outline: none;
+  transition: all 0.2s ease;
+  box-sizing: border-box;
+}
+
+.al-input:focus {
+  border-color: rgb(145, 145, 145);
+  background: rgb(215, 215, 215);
+}
+
+.al-input::placeholder { color: var(--text-dim); }
+
+
+.al-input-wrap {
+  position: relative;
+}
+
+.al-input-wrap .al-input {
+  padding-right: 70px;
+}
+
+.al-eye {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  font-family: 'Inter', sans-serif ;
+  transform: translateY(-50%);
+  border: none;
+  background: none;
+  color: #878787;
+  font-size: 0.7rem;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 0;
+  line-height: 1;
+}
+
+
+
+
+
+.al-eye:focus-visible {
+  outline: 2px solid #93c5fd;
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+
+/* ── Button ── */
+.al-btn {
+  width: 100%;
+  padding: 15px;
+  background: #000000;
+  color: #e0e2e1;
+  border: none;
+  border-radius: var(--radius-sm);
+ font-family: 'Inter', sans-serif;
+  font-size: 0.95rem;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  margin-top: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.al-btn:hover:not(:disabled) {
+  background: rgb(81, 81, 81);
+  transform: translateY(-1px);
+  box-shadow: 0 8px 24px rgba(82,183,136,0.3);
+}
+
+.al-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* ── Spinner ── */
+.al-spinner {
+  width: 18px;
+  height: 18px;
+  border: 2px solid rgba(0,0,0,0.3);
+  border-top-color: var(--bg);
+  border-radius: 50%;
+  animation: spin 0.7s linear infinite;
+  display: inline-block;
+}
+
+@keyframes spin { to { transform: rotate(360deg); } }
+
+/* ── Back link ── */
+.al-back {
+  text-align: center;
+  margin-top: 24px;
+}
+
+.al-back a {
+  font-size: 0.85rem;
+  color: var(--text-dim);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.al-back a:hover { color: var(--green); }
+
+/* ── Responsive ── */
+@media (max-width: 768px) {
+  .al-deco { display: none; }
+  .al-card { padding: 32px 24px; }
+}
